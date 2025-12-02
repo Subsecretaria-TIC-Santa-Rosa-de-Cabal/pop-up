@@ -1,0 +1,3 @@
+cryptography
+fastapi[standard]
+python-dotenv
