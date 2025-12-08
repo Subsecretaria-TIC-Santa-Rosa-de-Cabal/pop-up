@@ -177,3 +177,4 @@ pyrightconfig.json
 
 private_key.pem
 public_key.pem
+key.bin
